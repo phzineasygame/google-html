@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Imagens Simulado</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Link no canto superior direito -->
+    <div class="top-links">
+        <a href="index.html">Pesquisa Google</a>
+    </div>
+
+    <!-- Conteúdo central -->
+    <div class="main">
+        <img src="https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png"
+             alt="Logo do Google" class="logo">
+        <p class="subtitle">Imagens</p>
+
+        <form action="https://www.google.com/search" method="GET">
+            <input type="text" name="q" class="search-bar" placeholder="Pesquise imagens...">
+            <input type="hidden" name="udm" value="2">
+
+            <div class="buttons">
+                <input type="submit" value="Pesquisar Imagens">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
+
